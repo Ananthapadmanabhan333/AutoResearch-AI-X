@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - SQLITE_DB_PATH=/app/data/autoresearch.db
+    volumes:
+      - backend-data:/app/data
+    networks:
+      - autoresearch-net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_WS_URL=ws://localhost:8000/ws
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - backend
+    networks:
+      - autoresearch-net
+
+volumes:
+  backend-data:
+
+networks:
+  autoresearch-net:
+    driver: bridge

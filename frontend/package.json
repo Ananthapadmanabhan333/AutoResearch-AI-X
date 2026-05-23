@@ -1,0 +1,28 @@
+{
+  "name": "autoresearch-ai-x-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "15.0.3",
+    "react": "19.0.0-rc-66a30de9-20241107",
+    "react-dom": "19.0.0-rc-66a30de9-20241107",
+    "lucide-react": "^0.460.0",
+    "framer-motion": "^11.11.17",
+    "canvas-confetti": "^1.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/canvas-confetti": "^1.6.4",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.4.5"
+  }
+}

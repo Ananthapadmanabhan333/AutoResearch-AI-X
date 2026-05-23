@@ -1,0 +1,28 @@
+# Databases & local state
+*.db
+*.log
+.env
+.env.local
+.env.*.local
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+env/
+venv/
+
+# Node/Next artifacts
+node_modules/
+.next/
+out/
+build/
+dist/
+.DS_Store
+
+# OS specific files
+Thumbs.db
+Desktop.ini
